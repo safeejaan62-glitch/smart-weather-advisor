@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#123d2a">
+    <meta name="description" content="Weather intelligence and practical growing guidance for the people who feed the world.">
+    <title>Fieldwise — Weather intelligence for better farming</title>
+    <link rel="stylesheet" href="assets/css/app.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
+  </head>
+  <body>
+    <div id="app">
+      <header class="site-header" id="site-header">
+        <a class="brand" href="#home" aria-label="Fieldwise home">
+          <span class="brand-mark"><i data-lucide="sprout"></i></span>
+          <span>fieldwise<span class="brand-period">.</span></span>
+        </a>
+        <button class="mobile-menu-toggle icon-button" id="mobile-menu-toggle" aria-label="Open navigation" aria-expanded="false"><i data-lucide="menu"></i></button>
+        <nav class="public-nav" id="public-nav" aria-label="Main navigation">
+          <a href="#home" data-public-nav>Home</a>
+          <a href="#about" data-public-nav>About</a>
+          <a href="#features" data-public-nav>Features</a>
+          <a href="#how-it-works" data-public-nav>How it works</a>
+          <a href="#workspace" data-public-nav>Weather</a>
+          <a href="#contact" data-public-nav>Contact</a>
+        </nav>
+        <div class="header-actions">
+          <button class="button button-outline button-small" id="login-open">Admin login <i data-lucide="arrow-up-right"></i></button>
+          <button class="button button-green button-small hidden" id="workspace-open">Open workspace <i data-lucide="arrow-right"></i></button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero section-shell" id="home">
+          <div class="hero-photo" role="img" aria-label="Sunlight over a lush, cultivated landscape"></div>
+          <div class="hero-shade"></div>
+          <div class="hero-content">
+            <div class="eyebrow eyebrow-light"><span class="live-dot"></span> A clearer forecast for every field</div>
+            <h1>Smart weather.<br>Smarter farming.<br><span>Better future.</span></h1>
+            <p>Weather intelligence and thoughtful growing guidance, made for the people who feed the world.</p>
+            <div class="hero-actions">
+              <a class="button button-mint" href="#workspace"><i data-lucide="cloud-sun"></i> Explore the platform</a>
+              <a class="button button-glass" href="#features">Discover what’s possible <i data-lucide="arrow-down-right"></i></a>
+            </div>
+            <div class="hero-footnote"><i data-lucide="shield-check"></i> Forecasts powered by Open-Meteo</div>
+          </div>
+          <div class="hero-weather-card glass-card">
+            <div class="weather-card-top"><span class="weather-icon sunny-icon"><i data-lucide="sun"></i></span><span class="weather-live"><span class="live-dot"></span> LIVE FORECAST</span></div>
+            <div class="weather-card-location" id="hero-location">Checking your weather…</div>
+            <div class="weather-card-temp" id="hero-temperature">--<span>°</span></div>
+            <div class="weather-card-condition" id="hero-condition">Connecting to forecast</div>
+            <div class="weather-card-bottom"><span><i data-lucide="droplets"></i> <b id="hero-rain">--</b> rain</span><span><i data-lucide="wind"></i> <b id="hero-wind">--</b> km/h</span></div>
+          </div>
+          <div class="hero-scroll"><span></span> Scroll to explore</div>
+          <div class="hero-weather" aria-hidden="true"><span class="hero-cloud cloud-one"></span><span class="hero-cloud cloud-two"></span></div>
+        </section>
+
+        <section class="trust-strip" aria-label="Platform highlights">
+          <div><i data-lucide="cloud-sun"></i><span>Weather-aware decisions</span></div>
+          <div><i data-lucide="map-pin"></i><span>Forecasts for your location</span></div>
+          <div><i data-lucide="leaf"></i><span>Guidance grounded in conditions</span></div>
+          <div><i data-lucide="calendar-days"></i><span>Plan beyond today</span></div>
+        </section>
+
+        <section class="section section-about" id="about">
+          <div class="section-kicker">A little more certainty</div>
+          <div class="about-grid">
+            <div>
+              <h2>Farming has enough<br>unknowns already.</h2>
+              <p class="lead-copy">Fieldwise brings the weather closer to the work. Get a clear view of current conditions, see what the next few days may bring, and turn the forecast into practical next steps.</p>
+              <a class="text-link" href="#how-it-works">See how it works <i data-lucide="arrow-right"></i></a>
+            </div>
+            <div class="about-visual">
+              <div class="about-image"></div>
+              <div class="about-note"><span class="note-icon"><i data-lucide="cloud-rain"></i></span><div><strong>Timing matters.</strong><span>See rain risk before the clouds arrive.</span></div></div>
+              <div class="about-index">01 <span>FIELD NOTES</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-features" id="features">
+          <div class="section-heading">
+            <div><div class="section-kicker">Tools that grow with you</div><h2>One forecast.<br><span>Many better decisions.</span></h2></div>
+            <p>Everything you need to bring weather context into your day—from a quick check before heading out to planning for the week ahead.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card feature-primary"><span class="feature-icon"><i data-lucide="cloud-sun"></i></span><span class="feature-number">01 / WEATHER</span><h3>Know what’s overhead</h3><p>Live conditions, hourly outlook, and a five-day forecast for the place you farm.</p><a href="#workspace" class="feature-arrow" aria-label="Open live weather"><i data-lucide="arrow-up-right"></i></a></article>
+            <article class="feature-card"><span class="feature-icon"><i data-lucide="bell-ring"></i></span><span class="feature-number">02 / ALERTS</span><h3>Stay ahead of rain</h3><p>See forecast-driven rain and weather warnings, with browser alerts if you choose.</p><a href="#workspace" class="feature-arrow" aria-label="Open notifications"><i data-lucide="arrow-up-right"></i></a></article>
+            <article class="feature-card"><span class="feature-icon"><i data-lucide="sprout"></i></span><span class="feature-number">03 / ADVISOR</span><h3>Make the forecast useful</h3><p>Practical irrigation, sowing, and protection suggestions based on current conditions.</p><a href="#workspace" class="feature-arrow" aria-label="Open farming advisor"><i data-lucide="arrow-up-right"></i></a></article>
+            <article class="feature-card"><span class="feature-icon"><i data-lucide="map"></i></span><span class="feature-number">04 / FIELDS</span><h3>Your fields, together</h3><p>Save growing locations and compare the weather around each one.</p><a href="#workspace" class="feature-arrow" aria-label="Open field management"><i data-lucide="arrow-up-right"></i></a></article>
+            <article class="feature-card"><span class="feature-icon"><i data-lucide="chart-no-axes-combined"></i></span><span class="feature-number">05 / ANALYTICS</span><h3>Find the patterns</h3><p>Explore forecast temperature, rainfall, humidity, and wind in clear charts.</p><a href="#workspace" class="feature-arrow" aria-label="Open weather analytics"><i data-lucide="arrow-up-right"></i></a></article>
+            <article class="feature-card feature-quote"><span class="quote-mark">“</span><p>Good farming has always meant paying attention. We’re here to make the sky a little easier to read.</p><span>FIELDWISE / OUR APPROACH</span></article>
+          </div>
+        </section>
+
+        <section class="section how-section" id="how-it-works">
+          <div class="how-intro"><div class="section-kicker">Simple by design</div><h2>From the sky<br>to your next step.</h2><p>No complicated setup. Just the information that helps you plan with a little more confidence.</p></div>
+          <div class="steps-list">
+            <article class="step"><span>01</span><div><i data-lucide="map-pin"></i><h3>Choose a location</h3><p>Search your town or allow location access to see local conditions.</p></div></article>
+            <article class="step"><span>02</span><div><i data-lucide="cloud-sun"></i><h3>Read the forecast</h3><p>Check what’s happening now and what’s expected over the next five days.</p></div></article>
+            <article class="step"><span>03</span><div><i data-lucide="bell"></i><h3>Keep an eye on changes</h3><p>Review timely warnings when rain, heat, or wind enters the forecast.</p></div></article>
+            <article class="step"><span>04</span><div><i data-lucide="sprout"></i><h3>Plan your work</h3><p>Use weather-aware suggestions as one input in your farm decisions.</p></div></article>
+          </div>
+        </section>
+
+        <section class="section metrics-section">
+          <div class="metric-heading"><div class="section-kicker">The Fieldwise toolkit</div><h2>Clarity, without the noise.</h2><p>Platform capabilities, not claims about real-world outcomes.</p></div>
+          <div class="metrics-grid"><div><strong>5<span> days</span></strong><p>Forecast horizon</p></div><div><strong>24<span> hrs</span></strong><p>Hourly outlook</p></div><div><strong>4</strong><p>Core weather signals</p></div><div><strong>Any</strong><p>Searchable location</p></div></div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+          <div class="contact-copy"><div class="section-kicker">Start a conversation</div><h2>Growing something<br>good starts here.</h2><p>Questions, feedback, or an idea for the platform? We’d be glad to hear from you.</p><div class="contact-email"><i data-lucide="mail"></i><span>Send us a note<br><strong>Use the project contact form</strong></span></div></div>
+          <form id="contact-form" class="contact-form">
+            <div class="form-pair"><label>Your name<input name="name" autocomplete="name" required maxlength="100" placeholder="How should we call you?"></label><label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></label></div>
+            <label>Your message<textarea name="message" rows="4" required maxlength="3000" placeholder="Tell us what’s on your mind…"></textarea></label>
+            <div class="form-submit"><span id="contact-status" role="status"></span><button class="button button-green" type="submit">Send message <i data-lucide="arrow-up-right"></i></button></div>
+          </form>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-main">
+          <div class="footer-brand"><a class="brand brand-light" href="#home"><span class="brand-mark"><i data-lucide="sprout"></i></span><span>fieldwise<span class="brand-period">.</span></span></a><p>Weather intelligence and grounded guidance for a more resilient growing season.</p></div>
+          <div class="footer-links"><div><span>EXPLORE</span><a href="#about">About the project</a><a href="#features">Platform features</a><a href="#how-it-works">How it works</a></div><div><span>THE PLATFORM</span><a href="#workspace">Live weather</a><a href="#workspace">Farming advisor</a><a href="#workspace">Field management</a></div><div><span>GET IN TOUCH</span><a href="#contact">Contact us</a><a href="#home">Back to top ↑</a></div></div>
+        </div>
+        <div class="footer-bottom"><span>© <span id="copyright-year"></span> Fieldwise. Built for better-informed farming.</span><span>Weather data by Open-Meteo</span></div>
+      </footer>
+
+      <section id="workspace" class="workspace hidden" aria-label="Admin workspace">
+        <aside class="sidebar" id="sidebar">
+          <a href="#workspace" class="brand sidebar-brand"><span class="brand-mark"><i data-lucide="sprout"></i></span><span>fieldwise<span class="brand-period">.</span></span></a>
+          <div class="sidebar-label">WORKSPACE</div>
+          <nav class="sidebar-nav" aria-label="Workspace navigation">
+            <a href="#overview" data-page="overview"><i data-lucide="layout-dashboard"></i> Overview</a>
+            <a href="#weather" data-page="weather"><i data-lucide="cloud-sun"></i> Live weather</a>
+            <a href="#forecast" data-page="forecast"><i data-lucide="calendar-days"></i> Five-day forecast</a>
+            <a href="#advisor" data-page="advisor"><i data-lucide="sprout"></i> Farming advisor</a>
+            <a href="#fields" data-page="fields"><i data-lucide="map"></i> My fields</a>
+            <a href="#analytics" data-page="analytics"><i data-lucide="chart-no-axes-combined"></i> Analytics</a>
+            <a href="#notifications" data-page="notifications"><i data-lucide="bell"></i> Notifications <span class="nav-count hidden" id="alert-count">0</span></a>
+          </nav>
+          <div class="sidebar-bottom"><a href="#settings" data-page="settings"><i data-lucide="settings-2"></i> Settings</a><button id="logout-button"><i data-lucide="log-out"></i> Log out</button><div class="sidebar-user"><span class="avatar" id="sidebar-avatar">A</span><span><strong id="sidebar-user-name">Administrator</strong><small>Workspace admin</small></span><i data-lucide="more-horizontal"></i></div></div>
+        </aside>
+        <div class="workspace-main">
+          <div class="workspace-mobilebar"><button class="icon-button" id="sidebar-toggle" aria-label="Toggle menu"><i data-lucide="menu"></i></button><span class="mobile-brand">fieldwise<span>.</span></span><button class="icon-button" id="mobile-profile" aria-label="Account"><i data-lucide="user-round"></i></button></div>
+          <header class="workspace-topbar">
+            <div class="topbar-search"><i data-lucide="search"></i><input id="location-search" placeholder="Search any city or town…" autocomplete="off" aria-label="Search a location"><button id="search-location">Search</button><div id="search-results" class="search-results hidden"></div></div>
+            <div class="topbar-right"><button class="top-location" id="current-location"><i data-lucide="map-pin"></i><span id="current-location-label">Choose a location</span><i data-lucide="chevron-down"></i></button><span class="top-date" id="current-date"></span><button class="icon-button top-notifications" id="notification-shortcut" aria-label="Notifications"><i data-lucide="bell"></i><span class="notification-pip hidden"></span></button><span class="avatar top-avatar" id="top-avatar">A</span></div>
+          </header>
+          <div class="workspace-content" id="workspace-content"></div>
+        </div>
+      </section>
+
+      <div class="modal-backdrop hidden" id="login-modal" role="presentation">
+        <section class="login-dialog" role="dialog" aria-modal="true" aria-labelledby="login-title">
+          <button class="modal-close icon-button" id="login-close" aria-label="Close login"><i data-lucide="x"></i></button>
+          <div class="login-art"><div class="login-art-overlay"></div><div class="login-art-content"><span class="brand-mark"><i data-lucide="sprout"></i></span><div class="section-kicker eyebrow-light">FIELDWISE / PRIVATE WORKSPACE</div><h2>A little more<br>clarity for the<br>work ahead.</h2><p>Your farm weather, all in one place.</p><div class="login-art-sun"></div></div></div>
+          <div class="login-panel"><a class="brand login-brand" href="#home"><span class="brand-mark"><i data-lucide="sprout"></i></span><span>fieldwise<span class="brand-period">.</span></span></a><div class="login-form-wrap"><div class="section-kicker">ADMIN PORTAL</div><h2 id="login-title">Welcome back.</h2><p>Sign in to open your workspace.</p>
+            <form id="login-form"><label>Email address<input name="email" type="email" autocomplete="username" required placeholder="admin@example.com"></label><label>Password<span class="password-field"><input name="password" id="login-password" type="password" autocomplete="current-password" required placeholder="Enter your password"><button type="button" class="password-toggle" id="password-toggle" aria-label="Show password"><i data-lucide="eye"></i></button></span></label><div class="login-options"><label class="remember-label"><input type="checkbox" name="remember"> Remember this device</label><button type="button" id="forgot-password" class="forgot-link">Forgot password?</button></div><div class="login-error hidden" id="login-error" role="alert"></div><button class="button button-green login-submit" type="submit"><span>Sign in securely</span><i data-lucide="arrow-right"></i></button></form>
+            <div class="login-help"><i data-lucide="lock-keyhole"></i> Your account is protected with server-side sessions.</div>
+          </div><div class="login-footer">Weather intelligence for better-informed farming.</div></div>
+        </section>
+      </div>
+      <div class="toast-region" id="toast-region" aria-live="polite"></div>
+    </div>
+  </body>
+</html>
