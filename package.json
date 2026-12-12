@@ -1,0 +1,13 @@
+{
+  "name": "fieldwise-smart-weather-advisor",
+  "private": true,
+  "scripts": {
+    "tailwind:build": "tailwindcss -i ./assets/css/tailwind-source.css -o ./assets/css/tailwind-built.css --minify",
+    "tailwind:watch": "tailwindcss -i ./assets/css/tailwind-source.css -o ./assets/css/tailwind-built.css --watch",
+    "serve": "php -S 127.0.0.1:8000 -t .",
+    "start": "npm run tailwind:build && npm run serve"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}

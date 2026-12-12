@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Fieldwise: build Tailwind",
+      "type": "shell",
+      "command": "npm run tailwind:build",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Fieldwise: start PHP server",
+      "type": "shell",
+      "command": "php -S 127.0.0.1:8000 -t .",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Fieldwise: start",
+      "dependsOn": [
+        "Fieldwise: build Tailwind",
+        "Fieldwise: start PHP server"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

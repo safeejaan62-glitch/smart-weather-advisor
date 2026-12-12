@@ -6,13 +6,14 @@
     <meta name="theme-color" content="#123d2a">
     <meta name="description" content="Weather intelligence and practical growing guidance for the people who feed the world.">
     <title>Fieldwise — Weather intelligence for better farming</title>
+    <link rel="stylesheet" href="assets/css/tailwind-built.css">
     <link rel="stylesheet" href="assets/css/app.css">
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
     <script src="assets/js/app.js" defer></script>
   </head>
-  <body>
-    <div id="app">
-      <header class="site-header" id="site-header">
+  <body class="antialiased">
+    <div id="app" class="min-h-screen">
+      <header class="site-header w-full" id="site-header">
         <a class="brand" href="#home" aria-label="Fieldwise home">
           <span class="brand-mark"><i data-lucide="sprout"></i></span>
           <span>fieldwise<span class="brand-period">.</span></span>
@@ -32,8 +33,8 @@
         </div>
       </header>
 
-      <main>
-        <section class="hero section-shell" id="home">
+      <main class="overflow-hidden">
+        <section class="hero section-shell relative isolate" id="home">
           <div class="hero-photo" role="img" aria-label="Sunlight over a lush, cultivated landscape"></div>
           <div class="hero-shade"></div>
           <div class="hero-content">

@@ -5,20 +5,22 @@ Fieldwise is a responsive agricultural weather dashboard and public project site
 ## Requirements
 
 - PHP 8.1+ with `PDO_SQLite` and `mbstring`
-- A current browser and an internet connection for Google Fonts, Lucide icons, Chart.js, Unsplash photography, and the Open-Meteo APIs
+- A current browser, Node.js/npm for the Tailwind build, and an internet connection for Chart.js and the Open-Meteo APIs
 - HTTPS for deployment. Browser geolocation and notifications are limited to secure contexts (localhost is also treated as secure by browsers).
 
-No Composer or npm install is required. The browser libraries are loaded from CDNs.
+The Tailwind utility stylesheet is compiled locally with npm. Chart.js remains a CDN-loaded browser library and Open-Meteo is fetched by the browser. No Composer dependencies are required.
 
 ## Run in VS Code or locally
 
 ```sh
 git clone https://github.com/safeejaan62-glitch/smart-weather-advisor.git
 cd smart-weather-advisor
+npm install
+npm run tailwind:build
 php -S 127.0.0.1:8000 -t .
 ```
 
-In VS Code, choose **File → Open Folder…** and select `smart-weather-advisor`, then open **Terminal → New Terminal** and run the commands above. Keep the PHP server running in that terminal and open <http://127.0.0.1:8000> in a browser. The public landing page and live weather are available without signing in. The first forecast uses Nairobi as an initial location; search for any city or use the browser's location control to change it.
+In VS Code, choose **File → Open Folder…** and select `smart-weather-advisor`, then open **Terminal → Run Task → Fieldwise: start**. This builds Tailwind and starts the PHP server. Alternatively, open **Terminal → New Terminal** and run the commands above. Keep the PHP server running and open <http://127.0.0.1:8000>. The public landing page and live weather are available without signing in. The first forecast uses Nairobi as an initial location; search for any city or use the browser's location control to change it.
 
 In another terminal, create an administrator. The email is passed as an argument; the password is requested interactively and hidden in an interactive Unix terminal:
 

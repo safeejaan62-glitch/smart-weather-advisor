@@ -1,0 +1,7 @@
+{
+  "files.associations": {
+    "*.php": "php"
+  },
+  "tailwindCSS.experimental.configFile": "tailwind.config.js",
+  "editor.formatOnSave": false
+}
